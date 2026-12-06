@@ -2,7 +2,7 @@
 
 Generate a short video and retrieve its completed file. This guide takes you from your first API key to the result in a Dify Workflow. Screenshots use Dify CE 1.17.1 in English; later versions may move the same controls.
 
-[Read in Simplified Chinese](https://github.com/AceDataCloud/KlingDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=klingdify_readme_pricing)
+[Read in Simplified Chinese](https://github.com/AceDataCloud/KlingDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. Install the correct plugin
 
@@ -14,7 +14,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 
 ## 2. Get an API key with the correct access
 
-1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=klingdify_readme_api_key).
+1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen).
 2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Kling** access and current pricing/balance before generating.
 3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
