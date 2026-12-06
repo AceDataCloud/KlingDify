@@ -4,7 +4,7 @@ app:
   icon_background: null
   icon_type: emoji
   mode: workflow
-  name: Kling Step-by-step Tutorial
+  name: Kling Workflow
   use_icon_as_answer_icon: false
 dependencies: []
 kind: app
