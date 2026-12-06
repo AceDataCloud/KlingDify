@@ -2,7 +2,9 @@
 
 用文字或图片生成 Kling 视频，也可使用动作控制、口型同步等视频工具。
 
-[English](https://github.com/AceDataCloud/KlingDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/3369e077-2500-4263-86c7-cae0f0e7e843?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [下载工作流](https://raw.githubusercontent.com/AceDataCloud/KlingDify/main/docs/quickstart.dify.yml)
+[English](https://github.com/AceDataCloud/KlingDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/3369e077-2500-4263-86c7-cae0f0e7e843?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+
+> **第一次生成视频**：安装插件并配置 Ace API Key，在 Studio [导入示例工作流](https://raw.githubusercontent.com/AceDataCloud/KlingDify/v0.1.2/docs/quickstart.dify.yml)，选择凭据并点击 **Test Run**。打开 `media_urls` 里的视频链接。任务进行中时，用原 `task_id` 查询。
 
 ## 1. 安装插件
 
@@ -119,8 +121,6 @@ A teal cube on a cream table, gentle camera orbit, studio lighting, no text.
 | 429 限流 | 稍后再试并降低并发；不要打开付费生成的自动重试。 |
 | 超时、5xx、任务失败 | 先看原任务与请求历史，再决定是否重提；联系支持只提供 task_id/trace_id，不提供 Key。 |
 | 链接打不开 | 先确认任务最终成功，再检查 Dify 服务器/浏览器是否能访问返回的链接。 |
-
-[下载可导入工作流](https://github.com/AceDataCloud/KlingDify/raw/refs/heads/main/docs/quickstart.dify.yml)。在 Studio 导入后配置自己的凭据；文件不含任何 Key。
 
 ## 隐私、费用与支持
 
