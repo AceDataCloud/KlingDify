@@ -73,7 +73,7 @@ A teal cube on a cream table, gentle camera orbit, studio lighting, no text.
 
 ## 5. 绑定同一个任务并等待结果
 
-选中 **Kling Retrieve Task**。在 **Task ID（任务 ID）**框点击变量选择器（或输入 `/`），选择 **Kling → task_id**。必须选生成节点的输出变量，不能把变量名称作为普通文字输入。**Wait up to seconds（最长等待秒数）**填 `240`，本例 Trace ID 留空。
+选中 **Kling Retrieve Task**。在 **Task ID（任务 ID）**框点击变量选择器（或输入 `/`），选择 **Kling → task_id**。绑定生成节点的任务 ID 输出变量，并将 **最长等待秒数** 设为 `240`。
 
 ![选择生成节点的task_id变量](https://raw.githubusercontent.com/AceDataCloud/KlingDify/d09e7c0201532a012388a277ce3cc42d2e0716c7/_assets/tutorial/04-task-id.png)
 

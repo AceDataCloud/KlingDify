@@ -75,7 +75,7 @@ Start with a single text-to-video shot. **Action** `text2video`, **Mode** `std`,
 
 ## 5. Wait for the same task and map the result
 
-Select **Kling Retrieve Task**. In **Task ID**, click the variable picker (or type `/`) and choose **Kling → task_id**. It must be the output variable from the generation node, not its name typed as plain text. Set **Wait up to seconds** to `240`; leave Trace ID empty for this example.
+Select **Kling Retrieve Task**. In **Task ID**, click the variable picker (or type `/`) and choose **Kling → task_id**. Bind the generation node’s output variable and set **Wait up to seconds** to `240`.
 
 ![Task ID variable binding](https://raw.githubusercontent.com/AceDataCloud/KlingDify/d09e7c0201532a012388a277ce3cc42d2e0716c7/_assets/tutorial/04-task-id.png)
 
